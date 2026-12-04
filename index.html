@@ -3,24 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayushman Verma | Frontend &amp; Web Developer</title>
   <meta name="description" content="Portfolio of Ayushman Verma, frontend and web developer and MCA (Integrated) student at Gurugram University.">
-  <title>Ayushman Verma | Portfolio</title>
+  <meta name="theme-color" content="#231C1A">
+
+  <!-- Link preview (LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ayushman Verma | Frontend &amp; Web Developer">
+  <meta property="og:description" content="I build clean, responsive websites. See my projects, experience and AI art.">
+  <meta property="og:url" content="https://ayuvcoder.github.io/CodeAlpha_Portfolio/">
+  <meta property="og:image" content="https://ayuvcoder.github.io/CodeAlpha_Portfolio/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23231C1A'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23E0916A'%3EA%3C/text%3E%3C/svg%3E">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-<body>
+<body id="top">
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#home" class="logo">Ayushman Verma</a>
-      <nav class="nav">
+      <a href="#top" class="logo">Ayushman Verma</a>
+      <nav class="nav" aria-label="Main">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#art">Art</a>
         <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -28,72 +42,172 @@
 
   <main>
 
-    <section id="home" class="hero">
+    <section class="section hero" id="home">
       <div class="container">
-        <p class="eyebrow">Frontend &amp; Web Developer</p>
-        <h1>Hi, I’m Ayushman. I build clean, responsive websites.</h1>
-        <p class="hero-text">MCA (Integrated) student at Gurugram University, learning and building with HTML, CSS, JavaScript and Python.</p>
-      </div>
-    </section>
-
-    <section id="about" class="section section-alt">
-      <div class="container about-grid">
-        <h2>About me</h2>
-        <div class="about-text">
-          <p>I’m a second-year MCA (Integrated) student focused on web development, databases and software engineering. Outside class, I build responsive web components and practical tools from scratch.</p>
-          <p>I’m also the Class Representative for my batch, and I enjoy working with AI tools and prompt engineering.</p>
+        <div class="hi">
+          <img class="avatar" src="images/profile.jpg" alt="Photo of Ayushman Verma">
+          <div>
+            <p class="eyebrow">Hi, I’m</p>
+            <p class="hello">Ayushman Verma</p>
+            <p class="role">Frontend &amp; Web Developer · Gurugram, India</p>
+          </div>
+        </div>
+        <h1 class="hero-title">I build clean, responsive websites.</h1>
+        <p class="hero-text">I’m a computer applications student who likes turning small ideas into working tools, from web interfaces to Python scripts and AI-assisted creative work.</p>
+        <div class="btn-row">
+          <a href="#projects" class="btn btn-primary">See my work</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="section">
+    <section class="section section-alt" id="about">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>A builder who likes making things work</h2>
+        </div>
+        <div class="prose">
+          <p>I’m a second-year Integrated MCA student at Gurugram University, focused on web development, databases and software engineering.</p>
+          <p>Outside class, I build responsive web components, automate document workflows with Python and WeasyPrint, and experiment with generative AI tools and prompt engineering.</p>
+          <p>I enjoy practical projects: start with a real need, build it from scratch, and keep refining it until it feels right.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
       <div class="container">
-        <h2>Skills</h2>
-        <ul class="skills">
-          <li>HTML5</li>
-          <li>CSS3</li>
-          <li>JavaScript</li>
-          <li>Python</li>
-          <li>MySQL</li>
-          <li>C</li>
-          <li>Web Design</li>
-          <li>Prompt Engineering</li>
-          <li>Git &amp; GitHub</li>
+        <p class="eyebrow">Skills</p>
+        <h2>What I work with</h2>
+        <p class="lead">Grouped by how I use them day to day.</p>
+        <div class="grid grid-3">
+          <article class="card pad">
+            <h3 class="card-title">Frontend</h3>
+            <ul class="pills">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Web Design</li>
+            </ul>
+          </article>
+          <article class="card pad">
+            <h3 class="card-title">Languages &amp; Data</h3>
+            <ul class="pills">
+              <li>Python</li>
+              <li>C</li>
+              <li>MySQL</li>
+            </ul>
+          </article>
+          <article class="card pad">
+            <h3 class="card-title">Tools &amp; AI</h3>
+            <ul class="pills">
+              <li>Git &amp; GitHub</li>
+              <li>Prompt Engineering</li>
+              <li>Gemini</li>
+              <li>NightCafe</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h2>Things I’ve built</h2>
+        <p class="lead">Both are live, and the full code is on GitHub.</p>
+        <div class="grid grid-2">
+
+          <article class="card project">
+            <img class="shot" src="images/calculator.png" alt="Screenshot of the Calculator project" loading="lazy">
+            <div class="project-body">
+              <h3>Calculator</h3>
+              <p>A web calculator with all arithmetic operations, a clear display and real-time results.</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="btn-row">
+                <a class="btn btn-primary" href="https://ayuvcoder.github.io/CodeAlpha_Calculator/" target="_blank" rel="noopener">Live</a>
+                <a class="btn btn-outline" href="https://github.com/ayuVcoder/CodeAlpha_Calculator" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <img class="shot" src="images/gallery.png" alt="Screenshot of the Image Gallery project" loading="lazy">
+            <div class="project-body">
+              <h3>Image Gallery</h3>
+              <p>A museum-style gallery of 12 AI artworks I created on NightCafe, arranged in three halls.</p>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="btn-row">
+                <a class="btn btn-primary" href="https://ayuvcoder.github.io/CodeAlpha_ImageGallery/" target="_blank" rel="noopener">Live</a>
+                <a class="btn btn-outline" href="https://github.com/ayuVcoder/CodeAlpha_ImageGallery" target="_blank" rel="noopener">Code</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="art">
+      <div class="container">
+        <p class="eyebrow">Beyond code</p>
+        <h2>AI art and prompt craft</h2>
+        <p class="lead">On NightCafe I practise iterative prompting, negative prompting and image-to-image workflows, and I take part in the daily Promptle challenges.</p>
+        <ul class="art-grid">
+          <li>
+            <figure>
+              <img src="images/art-1.jpg" alt="The Lunar Overgrowth, AI artwork" loading="lazy">
+              <figcaption>The Lunar Overgrowth</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/art-2.jpg" alt="A Magical Sanctuary Of Knowledge, AI artwork" loading="lazy">
+              <figcaption>A Magical Sanctuary Of Knowledge</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/art-3.jpg" alt="The Twilight Spiral, AI artwork" loading="lazy">
+              <figcaption>The Twilight Spiral</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="images/art-4.jpg" alt="The Chrono-Nectar Perch, AI artwork" loading="lazy">
+              <figcaption>The Chrono-Nectar Perch</figcaption>
+            </figure>
+          </li>
         </ul>
-      </div>
-    </section>
-
-    <section id="projects" class="section section-alt">
-      <div class="container">
-        <h2>Projects</h2>
-        <div class="cards">
-
-          <article class="card">
-            <div class="card-bar"></div>
-            <h3>Calculator</h3>
-            <p>A web calculator with all arithmetic operations, a clear display and real-time results.</p>
-            <a href="https://ayuvcoder.github.io/CodeAlpha_Calculator/" target="_blank" rel="noopener">View live &rarr;</a>
-          </article>
-
-          <article class="card">
-            <div class="card-bar"></div>
-            <h3>Image Gallery</h3>
-            <p>A museum-style gallery of 12 AI artworks I created on NightCafe, arranged in three halls.</p>
-            <a href="https://ayuvcoder.github.io/CodeAlpha_ImageGallery/" target="_blank" rel="noopener">View live &rarr;</a>
-          </article>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://ayuvcoder.github.io/CodeAlpha_ImageGallery/" target="_blank" rel="noopener">Walk through the gallery</a>
+          <a class="btn btn-outline" href="https://creator.nightcafe.studio/u/notREALjapanese" target="_blank" rel="noopener">NightCafe profile</a>
         </div>
       </div>
     </section>
 
-    <section id="experience" class="section">
+    <section class="section section-alt" id="experience">
       <div class="container">
-        <h2>Experience</h2>
-        <div class="timeline">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I’m learning on the job</h2>
+        <p class="lead">Three virtual internships, all started in November 2026.</p>
+        <div class="jobs">
 
           <div class="job">
             <div>
               <h3>Frontend Development Intern · CodeAlpha</h3>
-              <p>Building responsive, interactive layouts with HTML, CSS and JavaScript, with version control on GitHub.</p>
+              <ul>
+                <li>Building responsive, interactive layouts with HTML, CSS and JavaScript</li>
+                <li>Managing all code and version control on GitHub</li>
+              </ul>
             </div>
             <span class="date">Nov 2026 – Present</span>
           </div>
@@ -101,7 +215,11 @@
           <div class="job">
             <div>
               <h3>Python Programming Intern · CodeNova</h3>
-              <p>Building clean, object-oriented Python 3 apps and CLI tools, documented on GitHub.</p>
+              <ul>
+                <li>Writing modular, PEP 8-compliant Python 3 using object-oriented design</li>
+                <li>Building CLI utilities with SQLite, JSON and CSV storage</li>
+                <li>Working on a Markdown-to-HTML converter and REST API tools with offline caching</li>
+              </ul>
             </div>
             <span class="date">Nov 2026 – Present</span>
           </div>
@@ -109,7 +227,10 @@
           <div class="job">
             <div>
               <h3>AI Prompt Engineering Intern · Inamigos Foundation</h3>
-              <p>Designing and testing structured prompts using Gemini, NightCafe and Gamma AI.</p>
+              <ul>
+                <li>Designing, testing and refining structured prompts with Gemini, NightCafe and Gamma AI</li>
+                <li>Contributing to frontend tasks such as site design and loading speed</li>
+              </ul>
             </div>
             <span class="date">Nov 2026 – Present</span>
           </div>
@@ -118,19 +239,54 @@
       </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section class="section" id="education">
+      <div class="container grid grid-3">
+
+        <article class="card pad">
+          <p class="eyebrow">Education</p>
+          <div class="entry">
+            <h3>Integrated MCA, Computer Application</h3>
+            <p>Gurugram University · 2025 – 2029</p>
+          </div>
+          <div class="entry">
+            <h3>Senior Secondary (XII), Science</h3>
+            <p>NIOS · 2024 · 89.33%</p>
+          </div>
+        </article>
+
+        <article class="card pad">
+          <p class="eyebrow">Leadership</p>
+          <div class="entry">
+            <h3>Class Representative, MCA (Integrated)</h3>
+            <p>Gurugram University · Aug 2026 – Present</p>
+          </div>
+          <p class="note">Main link between students and faculty for timetables, exam schedules and notices. I collect feedback and coordinate group submissions and internal assessment deadlines.</p>
+        </article>
+
+        <article class="card pad">
+          <p class="eyebrow">Certification</p>
+          <div class="entry">
+            <h3>be10x AI Tools &amp; Claude Workshop</h3>
+            <p>Nov 2026</p>
+          </div>
+          <p class="note">Practical AI workflows for coding, debugging, data analysis and automated presentations.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
       <div class="container contact-inner">
-        <h2>Let’s connect</h2>
-        <p>Open to internships where I can build, learn and work with a team.</p>
-        <div class="btn-row">
-          <a href="mailto:ayuvcoder@gmail.com" class="btn btn-gold">Email me</a>
-          <a href="https://www.linkedin.com/in/ayuvcoder-ayushman" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
-          <a href="https://github.com/ayuVcoder" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+        <div>
+          <h2>Let’s connect</h2>
+          <p>ayuvcoder@gmail.com · Gurugram, Haryana</p>
         </div>
         <div class="btn-row">
-          <a href="assets/Ayushman_Verma_Resume.pdf" class="btn btn-terracotta" download>Download resume</a>
+          <a class="btn btn-gold" href="mailto:ayuvcoder@gmail.com">Email</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/ayuvcoder-ayushman" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/ayuVcoder" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-primary" href="assets/Ayushman_Verma_Resume.pdf" download>Resume</a>
         </div>
-        <p class="email-text">ayuvcoder@gmail.com</p>
       </div>
     </section>
 
@@ -138,9 +294,11 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© 2026 Ayushman Verma · Gurugram, Haryana · <a href="https://github.com/ayuVcoder/CodeAlpha_Portfolio" target="_blank" rel="noopener">Source code</a></p>
+      <p>© 2026 Ayushman Verma · Built as part of the CodeAlpha Frontend Development Internship · <a href="https://github.com/ayuVcoder/CodeAlpha_Portfolio" target="_blank" rel="noopener">Source code</a></p>
     </div>
   </footer>
 
+  <a href="#top" class="to-top" aria-label="Back to top">↑</a>
+
 </body>
-  </html>
+</html>
