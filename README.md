@@ -1,40 +1,73 @@
-# Portfolio Website | CodeAlpha Internship Task 3
+# 🌐 Portfolio | CodeAlpha Frontend Internship – Task 3
 
-A responsive personal portfolio website built as part of the **CodeAlpha Frontend Development Internship**.
+A responsive personal portfolio with a soft dark theme, built with HTML, CSS and JavaScript for the **CodeAlpha Frontend Development Internship**.
 
-**Live site:** https://ayuvcoder.github.io/CodeAlpha_Portfolio/
+**🔗 Live site:** https://ayuvcoder.github.io/CodeAlpha_Portfolio/
 
-## Features
+## ✨ Features
 
-- Clean, responsive layout that works on phones, tablets and desktops
-- Warm light theme with a sticky navigation bar
-- Sections for About, Skills, Projects, Experience and Contact
-- Smooth scrolling, hover effects and scroll-reveal animations
-- Downloadable resume and links to email, LinkedIn and GitHub
+- Soft dark theme, responsive from phones to desktops, with a swipeable navigation bar on small screens
+- Sticky navigation that highlights the section you are reading
+- Smooth scrolling, scroll-reveal fade-ins and hover effects on cards, skills and buttons
+- Project cards with screenshots, tech tags, and Live and Code buttons
+- Back-to-top button and a downloadable resume
+- Link preview image and favicon, so the site looks good when shared on LinkedIn or WhatsApp
+- Accessibility basics: image descriptions, keyboard focus outlines and reduced-motion support
 
-## Built With
+## 🧭 Sections
 
-- HTML5
-- CSS3 (custom properties, Flexbox, Grid, media queries)
-- JavaScript (Intersection Observer)
+| Section | What it shows |
+|---------|---------------|
+| Home | Photo, name, role and intro |
+| About | Who I am and what I enjoy building |
+| Skills | Frontend, languages and data, tools and AI |
+| Projects | Calculator and Image Gallery, with live links and code |
+| Art | AI artworks and prompt-engineering practice |
+| Experience | Three internships |
+| Education | Degree, school, leadership and certification |
+| Contact | Email, LinkedIn, GitHub and resume |
 
-## Project Structure
+## ✅ Task Requirements
+
+- [x] Personal portfolio using HTML, CSS and JavaScript
+- [x] Showcases skills, projects, resume and contact info
+- [x] Clean, responsive layout with sections for About, Projects and more
+- [x] Smooth scroll, animations and hover effects
+- [x] Bonus: deployed on GitHub Pages
+
+## 🛠️ Built With
+
+- HTML5 (semantic structure)
+- CSS3 (custom properties, Grid, Flexbox, animations, media queries)
+- Vanilla JavaScript (Intersection Observer), no frameworks or libraries
+- Google Fonts: Inter and Playfair Display
+- Hosted on GitHub Pages
+
+## 📁 Project Structure
 
 ```
 CodeAlpha_Portfolio/
-├── index.html
-├── style.css
-├── script.js
-└── assets/
-    └── Ayushman_Verma_Resume.pdf
+├── index.html      # page structure and content
+├── style.css       # soft dark theme and responsive layout
+├── script.js       # scroll reveal, nav highlight and back-to-top
+├── images/         # profile photo, project screenshots, artwork, link preview
+├── assets/         # resume PDF
+├── screenshot.png
+└── README.md
 ```
 
-## Author
+## 🚀 Run Locally
 
-**Ayushman Verma**
-MCA (Integrated), Gurugram University
+1. Download or clone this repository.
+2. Open `index.html` in any web browser. No build step is needed.
+
+## 👤 Author
+
+**Ayushman Verma**, MCA (Integrated), Gurugram University
 
 - GitHub: [ayuVcoder](https://github.com/ayuVcoder)
-- LinkedIn: [ayuvcoder-ayushman](https://www.linkedin.com/in/ayuvcoder-ayushman)
+- LinkedIn: [Ayushman Verma](https://www.linkedin.com/in/ayuvcoder-ayushman)
 
-Trigger Pages rebuild
+## 🖼️ Screenshot
+
+![Portfolio in desktop view](screenshot.png)
